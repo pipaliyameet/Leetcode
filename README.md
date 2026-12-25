@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/pipaliyameet/Leetcode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/pipaliyameet/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0319-bulb-switcher](https://github.com/pipaliyameet/Leetcode/tree/master/0319-bulb-switcher) |
+| [0382-linked-list-random-node](https://github.com/pipaliyameet/Leetcode/tree/master/0382-linked-list-random-node) |
 | [0441-arranging-coins](https://github.com/pipaliyameet/Leetcode/tree/master/0441-arranging-coins) |
 | [0628-maximum-product-of-three-numbers](https://github.com/pipaliyameet/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/pipaliyameet/Leetcode/tree/master/0836-rectangle-overlap) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0143-reorder-list](https://github.com/pipaliyameet/Leetcode/tree/master/0143-reorder-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/pipaliyameet/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
+| [0382-linked-list-random-node](https://github.com/pipaliyameet/Leetcode/tree/master/0382-linked-list-random-node) |
 ## Two Pointers
 |  |
 | ------- |
@@ -355,4 +357,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/pipaliyameet/Leetcode/tree/master/0319-bulb-switcher) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/pipaliyameet/Leetcode/tree/master/0382-linked-list-random-node) |
+## Randomized
+|  |
+| ------- |
+| [0382-linked-list-random-node](https://github.com/pipaliyameet/Leetcode/tree/master/0382-linked-list-random-node) |
 <!---LeetCode Topics End-->
