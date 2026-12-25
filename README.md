@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/pipaliyameet/Leetcode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/pipaliyameet/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0319-bulb-switcher](https://github.com/pipaliyameet/Leetcode/tree/master/0319-bulb-switcher) |
+| [0372-super-pow](https://github.com/pipaliyameet/Leetcode/tree/master/0372-super-pow) |
 | [0382-linked-list-random-node](https://github.com/pipaliyameet/Leetcode/tree/master/0382-linked-list-random-node) |
 | [0441-arranging-coins](https://github.com/pipaliyameet/Leetcode/tree/master/0441-arranging-coins) |
 | [0628-maximum-product-of-three-numbers](https://github.com/pipaliyameet/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/pipaliyameet/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0372-super-pow](https://github.com/pipaliyameet/Leetcode/tree/master/0372-super-pow) |
 ## Tree
 |  |
 | ------- |
@@ -365,4 +367,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0382-linked-list-random-node](https://github.com/pipaliyameet/Leetcode/tree/master/0382-linked-list-random-node) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/pipaliyameet/Leetcode/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/pipaliyameet/Leetcode/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
