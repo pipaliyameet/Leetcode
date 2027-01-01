@@ -273,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/pipaliyameet/Leetcode/tree/master/0278-first-bad-version) |
 | [0441-arranging-coins](https://github.com/pipaliyameet/Leetcode/tree/master/0441-arranging-coins) |
 | [0658-find-k-closest-elements](https://github.com/pipaliyameet/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/pipaliyameet/Leetcode/tree/master/0713-subarray-product-less-than-k) |
@@ -400,4 +401,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/pipaliyameet/Leetcode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/pipaliyameet/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
