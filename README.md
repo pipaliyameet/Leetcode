@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0718-maximum-length-of-repeated-subarray](https://github.com/pipaliyameet/Leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0724-find-pivot-index](https://github.com/pipaliyameet/Leetcode/tree/master/0724-find-pivot-index) |
 | [0819-most-common-word](https://github.com/pipaliyameet/Leetcode/tree/master/0819-most-common-word) |
+| [0848-shifting-letters](https://github.com/pipaliyameet/Leetcode/tree/master/0848-shifting-letters) |
 | [0877-stone-game](https://github.com/pipaliyameet/Leetcode/tree/master/0877-stone-game) |
 | [1051-height-checker](https://github.com/pipaliyameet/Leetcode/tree/master/1051-height-checker) |
 | [1207-unique-number-of-occurrences](https://github.com/pipaliyameet/Leetcode/tree/master/1207-unique-number-of-occurrences) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0551-student-attendance-record-i](https://github.com/pipaliyameet/Leetcode/tree/master/0551-student-attendance-record-i) |
 | [0680-valid-palindrome-ii](https://github.com/pipaliyameet/Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0819-most-common-word](https://github.com/pipaliyameet/Leetcode/tree/master/0819-most-common-word) |
+| [0848-shifting-letters](https://github.com/pipaliyameet/Leetcode/tree/master/0848-shifting-letters) |
 | [1021-remove-outermost-parentheses](https://github.com/pipaliyameet/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/pipaliyameet/Leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1154-day-of-the-year](https://github.com/pipaliyameet/Leetcode/tree/master/1154-day-of-the-year) |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/pipaliyameet/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/pipaliyameet/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/pipaliyameet/Leetcode/tree/master/0724-find-pivot-index) |
+| [0848-shifting-letters](https://github.com/pipaliyameet/Leetcode/tree/master/0848-shifting-letters) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/pipaliyameet/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Bracket Sequences
 |  |
