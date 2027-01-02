@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pipaliyameet/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pipaliyameet/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3794-reverse-string-prefix](https://github.com/pipaliyameet/Leetcode/tree/master/3794-reverse-string-prefix) |
+| [3798-largest-even-number](https://github.com/pipaliyameet/Leetcode/tree/master/3798-largest-even-number) |
 | [3884-first-matching-character-from-both-ends](https://github.com/pipaliyameet/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/pipaliyameet/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
