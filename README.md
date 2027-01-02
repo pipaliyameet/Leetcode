@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/pipaliyameet/Leetcode/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/pipaliyameet/Leetcode/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/pipaliyameet/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0551-student-attendance-record-i](https://github.com/pipaliyameet/Leetcode/tree/master/0551-student-attendance-record-i) |
 | [0680-valid-palindrome-ii](https://github.com/pipaliyameet/Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0819-most-common-word](https://github.com/pipaliyameet/Leetcode/tree/master/0819-most-common-word) |
 | [1021-remove-outermost-parentheses](https://github.com/pipaliyameet/Leetcode/tree/master/1021-remove-outermost-parentheses) |
